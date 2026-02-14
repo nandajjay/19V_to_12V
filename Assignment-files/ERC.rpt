@@ -1,0 +1,1105 @@
+ERC report (2026-02-14T18:33:20+0530, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_issues]: Symbol 'SS24FL' has been modified in library 'SS24FL'
+    ; warning
+    @(7275.00 mils, 1500.00 mils): Symbol D2 [SS24FL]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7275.00 mils, 1275.00 mils): Horizontal Wire, length 625.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7275.00 mils, 1275.00 mils): Vertical Wire, length 25.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1875.00 mils): Symbol #PWR018 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1875.00 mils): Symbol #PWR018 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1875.00 mils): Symbol #PWR018 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1875.00 mils): Symbol #PWR018 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7275.00 mils, 1875.00 mils): Symbol #PWR018 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5250.00 mils, 1475.00 mils): Symbol #PWR014 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5250.00 mils, 1475.00 mils): Symbol #PWR014 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5250.00 mils, 1475.00 mils): Symbol #PWR014 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6650.00 mils, 1675.00 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6650.00 mils, 1675.00 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6650.00 mils, 1675.00 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6650.00 mils, 1675.00 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6650.00 mils, 1675.00 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1700.00 mils): Symbol D2 Pin 1 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1700.00 mils): Symbol D2 Pin 1 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(7275.00 mils, 1700.00 mils): Symbol D2 Pin 1 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7275.00 mils, 1700.00 mils): Symbol D2 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7275.00 mils, 1700.00 mils): Vertical Wire, length 175.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6650.00 mils, 1075.00 mils): Horizontal Wire, length 1500.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6650.00 mils, 1575.00 mils): Vertical Wire, length 100.00 mils
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 1575.00 mils): Symbol P1 Pin 3 [3, Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 1575.00 mils): Symbol P1 Pin 3 [3, Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 1575.00 mils): Vertical Wire, length 75.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 1650.00 mils): Symbol #PWR011 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 1650.00 mils): Symbol #PWR011 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 1650.00 mils): Symbol #PWR011 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 1650.00 mils): Symbol #PWR011 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 1650.00 mils): Symbol #PWR011 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(3875.00 mils, 1350.00 mils): Symbol D1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(7275.00 mils, 1700.00 mils): Symbol D2 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(9975.00 mils, 3350.00 mils): Symbol P3 Pin 3 [3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(6650.00 mils, 1575.00 mils): Symbol U1 Pin 3 [TAB, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 1225.00 mils): Vertical Wire, length 150.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 1375.00 mils): Symbol P1 Pin 1 [1, Passive, Line]
+[lib_symbol_issues]: Symbol 'C1206C476M8PACTU' has been modified in library 'C1206C476M8PACTU'
+    ; warning
+    @(8700.00 mils, 4150.00 mils): Symbol C6 [C1206C476M8PACTU]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 4225.00 mils): Symbol Rf1 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9225.00 mils, 3875.00 mils): Vertical Wire, length 275.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9225.00 mils, 4150.00 mils): Symbol C5 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(8700.00 mils, 4450.00 mils): Symbol C6 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(8700.00 mils, 4450.00 mils): Symbol C6 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(8700.00 mils, 4450.00 mils): Symbol C6 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(8700.00 mils, 4450.00 mils): Symbol C6 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8950.00 mils, 4650.00 mils): Vertical Wire, length 175.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8950.00 mils, 4825.00 mils): Symbol #PWR08 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9225.00 mils, 4450.00 mils): Symbol C5 Pin 1 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9225.00 mils, 4450.00 mils): Symbol C5 Pin 1 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9225.00 mils, 4450.00 mils): Symbol C5 Pin 1 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9225.00 mils, 4450.00 mils): Symbol C5 Pin 1 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[lib_symbol_issues]: Symbol 'C1206C476M8PACTU' has been modified in library 'C1206C476M8PACTU'
+    ; warning
+    @(9225.00 mils, 4450.00 mils): Symbol C5 [C1206C476M8PACTU]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8950.00 mils, 4650.00 mils): Horizontal Wire, length 275.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9225.00 mils, 4450.00 mils): Vertical Wire, length 200.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 3875.00 mils): Horizontal Wire, length 575.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8700.00 mils, 3875.00 mils): Horizontal Wire, length 525.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8700.00 mils, 3875.00 mils): Vertical Wire, length 275.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 3875.00 mils): Vertical Wire, length 350.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6375.00 mils, 4225.00 mils): Vertical Wire, length 975.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6375.00 mils, 5200.00 mils): Horizontal Wire, length 1750.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6625.00 mils, 3875.00 mils): Horizontal Wire, length 150.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6625.00 mils, 3875.00 mils): Vertical Wire, length 200.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6775.00 mils, 4025.00 mils): Symbol D3 Pin 1 [1, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(1300.00 mils, 1250.00 mils): Symbol J1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(9975.00 mils, 1575.00 mils): Symbol P1 Pin 3 [3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(9975.00 mils, 2475.00 mils): Symbol P2 Pin 3 [3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(9975.00 mils, 3350.00 mils): Symbol P3 Pin 3 [3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(5250.00 mils, 1275.00 mils): Symbol U1 Pin 5 [~ON~/OFF, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(5975.00 mils, 4375.00 mils): Symbol U2 Pin 7 [GND, Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Vertical Wire, length 50.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6775.00 mils, 4475.00 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(6625.00 mils, 3675.00 mils): Symbol C4 Pin 1 [Passive, Line]
+    @(6775.00 mils, 4025.00 mils): Symbol D3 Pin 1 [1, Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6625.00 mils, 3675.00 mils): Symbol C4 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 2475.00 mils): Symbol P2 Pin 3 [3, Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 2475.00 mils): Symbol P2 Pin 3 [3, Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 2475.00 mils): Vertical Wire, length 75.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 3025.00 mils): Vertical Wire, length 125.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 3425.00 mils): Symbol #PWR09 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 3425.00 mils): Symbol #PWR09 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 3425.00 mils): Symbol #PWR09 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 3425.00 mils): Symbol #PWR09 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 3425.00 mils): Symbol #PWR09 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 2550.00 mils): Symbol #PWR010 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 2550.00 mils): Symbol #PWR010 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 2550.00 mils): Symbol #PWR010 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 2550.00 mils): Symbol #PWR010 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 2550.00 mils): Symbol #PWR010 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 2150.00 mils): Vertical Wire, length 125.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 2275.00 mils): Symbol P2 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 3350.00 mils): Symbol P3 Pin 3 [3, Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(9975.00 mils, 3350.00 mils): Symbol P3 Pin 3 [3, Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 3350.00 mils): Vertical Wire, length 75.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9975.00 mils, 3150.00 mils): Symbol P3 Pin 1 [1, Passive, Line]
+[lib_symbol_issues]: Symbol 'MSS1210-683MEB' has been modified in library 'MSS1210-683MEB'
+    ; warning
+    @(8450.00 mils, 1075.00 mils): Symbol L1 [MSS1210-683MEB]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8750.00 mils, 1075.00 mils): Horizontal Wire, length 125.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8875.00 mils, 925.00 mils): Vertical Wire, length 150.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8150.00 mils, 1075.00 mils): Symbol L1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1075.00 mils): Symbol C10 Pin 1 [Unspecified, Line]
+    @(7275.00 mils, 1300.00 mils): Symbol D2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1075.00 mils): Symbol C10 Pin 1 [Unspecified, Line]
+    @(8750.00 mils, 1075.00 mils): Symbol L1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1075.00 mils): Symbol C10 Pin 1 [Unspecified, Line]
+    @(9975.00 mils, 2275.00 mils): Symbol P2 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(9050.00 mils, 1075.00 mils): Symbol C10 Pin 1 [Unspecified, Line]
+    @(6650.00 mils, 1275.00 mils): Symbol U1 Pin 4 [FB, Bidirectional, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8875.00 mils, 1075.00 mils): Vertical Wire, length 200.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8875.00 mils, 1075.00 mils): Horizontal Wire, length 175.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9050.00 mils, 1075.00 mils): Symbol C10 Pin 1 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(1300.00 mils, 1250.00 mils): Symbol J1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(9975.00 mils, 1575.00 mils): Symbol P1 Pin 3 [3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(9975.00 mils, 2475.00 mils): Symbol P2 Pin 3 [3, Passive, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol #PWR016 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol #PWR016 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol #PWR016 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol #PWR016 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(5975.00 mils, 4375.00 mils): Symbol U2 Pin 7 [GND, Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol #PWR016 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(8125.00 mils, 6250.00 mils): Symbol Rf2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(5250.00 mils, 1475.00 mils): Symbol U1 Pin 3 [GND, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+    @(5250.00 mils, 1275.00 mils): Symbol U1 Pin 5 [~ON~/OFF, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8875.00 mils, 1275.00 mils): Horizontal Wire, length 1600.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 5025.00 mils): Vertical Wire, length 175.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 5200.00 mils): Vertical Wire, length 250.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 6250.00 mils): Symbol Rf2 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 6250.00 mils): Vertical Wire, length 150.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8125.00 mils, 6400.00 mils): Symbol #PWR07 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8950.00 mils, 4825.00 mils): Symbol #PWR08 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8950.00 mils, 4825.00 mils): Symbol #PWR08 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8950.00 mils, 4825.00 mils): Symbol #PWR08 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8950.00 mils, 4825.00 mils): Symbol #PWR08 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8125.00 mils, 6400.00 mils): Symbol #PWR07 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8125.00 mils, 6400.00 mils): Symbol #PWR07 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8125.00 mils, 6400.00 mils): Symbol #PWR07 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(8125.00 mils, 6400.00 mils): Symbol #PWR07 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(8125.00 mils, 6250.00 mils): Symbol Rf2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(6650.00 mils, 1575.00 mils): Symbol U1 Pin 3 [TAB, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(5250.00 mils, 1475.00 mils): Symbol U1 Pin 3 [GND, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6775.00 mils, 3875.00 mils): Vertical Wire, length 150.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(6775.00 mils, 3875.00 mils): Horizontal Wire, length 250.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8025.00 mils, 3875.00 mils): Symbol L2 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(8025.00 mils, 3875.00 mils): Horizontal Wire, length 100.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6775.00 mils, 4475.00 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6775.00 mils, 4475.00 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6775.00 mils, 4475.00 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(6775.00 mils, 4475.00 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(6775.00 mils, 4025.00 mils): Symbol D3 Pin 1 [1, Unspecified, Line]
+    @(7025.00 mils, 3875.00 mils): Symbol L2 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Output are connected
+    ; warning
+    @(6775.00 mils, 4025.00 mils): Symbol D3 Pin 1 [1, Unspecified, Line]
+    @(5975.00 mils, 3875.00 mils): Symbol U2 Pin 8 [PH, Output, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2925.00 mils, 4775.00 mils): Symbol R1 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5025.00 mils): Symbol R2 Pin 1 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 4775.00 mils): Vertical Wire, length 125.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 4775.00 mils): Symbol R1 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4225.00 mils, 4025.00 mils): Horizontal Wire, length 550.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3675.00 mils, 4025.00 mils): Vertical Wire, length 550.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4225.00 mils, 4025.00 mils): Vertical Wire, length 550.00 mils
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(3675.00 mils, 4875.00 mils): Symbol C7 Pin 2 [Passive, Line]
+    @(3675.00 mils, 4875.00 mils): Symbol R3 Pin 1 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3675.00 mils, 4875.00 mils): Symbol R3 Pin 1 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4225.00 mils, 4875.00 mils): Vertical Wire, length 525.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3325.00 mils, 3675.00 mils): Vertical Wire, length 1225.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 3475.00 mils): Horizontal Wire, length 1650.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 3475.00 mils): Vertical Wire, length 500.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3325.00 mils, 4900.00 mils): Horizontal Wire, length 400.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 4900.00 mils): Vertical Wire, length 125.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3675.00 mils, 4575.00 mils): Symbol C7 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4225.00 mils, 4875.00 mils): Symbol C9 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4225.00 mils, 4875.00 mils): Symbol C9 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4225.00 mils, 4875.00 mils): Symbol C9 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4225.00 mils, 4875.00 mils): Symbol C9 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4225.00 mils, 4875.00 mils): Symbol C9 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2625.00 mils, 3475.00 mils): Symbol C3 Pin 1 [Passive, Line]
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2625.00 mils, 3475.00 mils): Horizontal Wire, length 300.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2625.00 mils, 3475.00 mils): Symbol C3 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3775.00 mils): Symbol C2 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3775.00 mils): Symbol C2 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3775.00 mils): Symbol C2 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3775.00 mils): Symbol C2 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3775.00 mils): Horizontal Wire, length 500.00 mils
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3475.00 mils): Symbol C2 Pin 1 [Passive, Line]
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3475.00 mils): Horizontal Wire, length 500.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3475.00 mils): Symbol C2 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3900.00 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3900.00 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3900.00 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3900.00 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2625.00 mils, 3775.00 mils): Symbol C3 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2625.00 mils, 3775.00 mils): Symbol C3 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2625.00 mils, 3775.00 mils): Symbol C3 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(2625.00 mils, 3775.00 mils): Symbol C3 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2625.00 mils, 3775.00 mils): Horizontal Wire, length 500.00 mils
+[pin_to_pin]: Pins of type Power output and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3875.00 mils): Symbol #FLG01 Pin 1 [Power output, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3775.00 mils): Vertical Wire, length 100.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3875.00 mils): Vertical Wire, length 25.00 mils
+[pin_to_pin]: Pins of type Power output and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3875.00 mils): Symbol #FLG01 Pin 1 [Power output, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power output and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3875.00 mils): Symbol #FLG01 Pin 1 [Power output, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power output and Unspecified are connected
+    ; warning
+    @(2125.00 mils, 3875.00 mils): Symbol #FLG01 Pin 1 [Power output, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3900.00 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2125.00 mils, 3875.00 mils): Symbol #FLG01 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1050.00 mils): Symbol D1 Pin 1 [Passive, Line]
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3875.00 mils, 1050.00 mils): Horizontal Wire, length 175.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3750.00 mils, 1050.00 mils): Horizontal Wire, length 125.00 mils
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1075.00 mils): Symbol C1N1 Pin 1 [Passive, Line]
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4250.00 mils, 1075.00 mils): Horizontal Wire, length 1000.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4250.00 mils, 1375.00 mils): Vertical Wire, length 275.00 mils
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol D1 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol D1 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol D1 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1650.00 mils): Symbol #PWR013 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1650.00 mils): Symbol #PWR013 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1650.00 mils): Symbol #PWR013 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1650.00 mils): Symbol #PWR013 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+    @(9975.00 mils, 1375.00 mils): Symbol P1 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+    @(2925.00 mils, 3975.00 mils): Symbol R1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+    @(5250.00 mils, 1075.00 mils): Symbol U1 Pin 1 [VIN, Input, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+    @(4575.00 mils, 3475.00 mils): Symbol U2 Pin 2 [VIN, Input, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol #PWR012 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol #PWR012 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol #PWR012 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol #PWR012 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol #PWR012 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3875.00 mils, 1350.00 mils): Symbol D1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(1300.00 mils, 1250.00 mils): Symbol #PWR019 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(1300.00 mils, 1250.00 mils): Symbol #PWR019 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(1300.00 mils, 1250.00 mils): Symbol #PWR019 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[lib_symbol_issues]: Symbol '1287-ST' has been modified in library '1287-ST'
+    ; warning
+    @(1700.00 mils, 1150.00 mils): Symbol S1 [1287-ST]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(1625.00 mils, 3425.00 mils): Vertical Wire, length 50.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(1625.00 mils, 3475.00 mils): Symbol C1 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(1625.00 mils, 3475.00 mils): Horizontal Wire, length 500.00 mils
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3350.00 mils, 1050.00 mils): Symbol F1 Pin 1 [1, Unspecified, Line]
+    @(3125.00 mils, 1050.00 mils): Symbol S2 Pin 2 [Passive, Line]
+[lib_symbol_issues]: Symbol '1287-ST' has been modified in library '1287-ST'
+    ; warning
+    @(2725.00 mils, 1150.00 mils): Symbol S2 [1287-ST]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3125.00 mils, 1050.00 mils): Symbol S2 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3125.00 mils, 1050.00 mils): Horizontal Wire, length 225.00 mils
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1625.00 mils, 3475.00 mils): Symbol C1 Pin 1 [Passive, Line]
+    @(3750.00 mils, 1050.00 mils): Symbol F1 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(1300.00 mils, 1250.00 mils): Symbol #PWR019 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1300.00 mils, 1250.00 mils): Symbol J1 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1300.00 mils, 1250.00 mils): Symbol J1 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[lib_symbol_issues]: Symbol 'RAPC10U' has been modified in library 'RAPC10U'
+    ; warning
+    @(1000.00 mils, 1150.00 mils): Symbol J1 [RAPC10U]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1625.00 mils, 3775.00 mils): Symbol C1 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1625.00 mils, 3775.00 mils): Symbol C1 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1625.00 mils, 3775.00 mils): Symbol C1 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(1625.00 mils, 3775.00 mils): Symbol C1 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5975.00 mils, 4225.00 mils): Horizontal Wire, length 400.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5975.00 mils, 4375.00 mils): Vertical Wire, length 175.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5975.00 mils, 3875.00 mils): Horizontal Wire, length 650.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5975.00 mils, 3675.00 mils): Horizontal Wire, length 350.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5375.00 mils): Symbol #PWR03 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5375.00 mils): Symbol #PWR03 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5375.00 mils): Symbol #PWR03 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5375.00 mils): Symbol #PWR03 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4225.00 mils, 5400.00 mils): Horizontal Wire, length 275.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 5375.00 mils): Symbol #PWR03 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5225.00 mils): Symbol C8 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5225.00 mils): Symbol C8 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5225.00 mils): Symbol C8 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4575.00 mils, 5225.00 mils): Symbol C8 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 5225.00 mils): Vertical Wire, length 150.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 5225.00 mils): Symbol C8 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5975.00 mils, 4550.00 mils): Symbol #PWR06 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5975.00 mils, 4550.00 mils): Symbol #PWR06 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5975.00 mils, 4550.00 mils): Symbol #PWR06 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5975.00 mils, 4550.00 mils): Symbol #PWR06 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5975.00 mils, 4550.00 mils): Symbol #PWR06 Pin 1 [Power input, Line]
+[lib_symbol_issues]: Symbol 'TPS54531DDAR' has been modified in library 'TPS54531DDAR'
+    ; warning
+    @(5275.00 mils, 3975.00 mils): Symbol U2 [TPS54531DDAR]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 3675.00 mils): Horizontal Wire, length 1250.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 4025.00 mils): Horizontal Wire, length 350.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 3675.00 mils): Symbol U2 Pin 3 [EN, Input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4575.00 mils, 4225.00 mils): Vertical Wire, length 700.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3950.00 mils, 5400.00 mils): Symbol #PWR04 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3950.00 mils, 5400.00 mils): Symbol #PWR04 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3950.00 mils, 5400.00 mils): Symbol #PWR04 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(3950.00 mils, 5400.00 mils): Symbol #PWR04 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+    @(8125.00 mils, 6250.00 mils): Symbol Rf2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+    @(6650.00 mils, 1575.00 mils): Symbol U1 Pin 3 [TAB, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+    @(5250.00 mils, 1475.00 mils): Symbol U1 Pin 3 [GND, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Vertical Wire, length 125.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2925.00 mils, 5650.00 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2925.00 mils, 5650.00 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2925.00 mils, 5650.00 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(2925.00 mils, 5650.00 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 5650.00 mils): Symbol #PWR02 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+    @(8125.00 mils, 6250.00 mils): Symbol Rf2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+    @(6650.00 mils, 1575.00 mils): Symbol U1 Pin 3 [TAB, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+    @(5250.00 mils, 1475.00 mils): Symbol U1 Pin 3 [GND, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+    @(5250.00 mils, 1275.00 mils): Symbol U1 Pin 5 [~ON~/OFF, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+    @(5975.00 mils, 4375.00 mils): Symbol U2 Pin 7 [GND, Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3675.00 mils, 5400.00 mils): Horizontal Wire, length 275.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(3675.00 mils, 5375.00 mils): Vertical Wire, length 25.00 mils
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+    @(5250.00 mils, 1275.00 mils): Symbol U1 Pin 5 [~ON~/OFF, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+    @(5975.00 mils, 4375.00 mils): Symbol U2 Pin 7 [GND, Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(2925.00 mils, 5025.00 mils): Symbol R2 Pin 1 [Unspecified, Line]
+    @(4575.00 mils, 3675.00 mils): Symbol U2 Pin 3 [EN, Input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(2925.00 mils, 5025.00 mils): Symbol R2 Pin 1 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4800.00 mils, 1475.00 mils): Symbol #PWR017 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4800.00 mils, 1475.00 mils): Symbol #PWR017 Pin 1 [Power input, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4800.00 mils, 1475.00 mils): Symbol #PWR017 Pin 1 [Power input, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(4800.00 mils, 1475.00 mils): Symbol #PWR017 Pin 1 [Power input, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4800.00 mils, 1275.00 mils): Horizontal Wire, length 450.00 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4800.00 mils, 1475.00 mils): Symbol #PWR017 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4800.00 mils, 1475.00 mils): Vertical Wire, length 200.00 mils
+[pin_to_pin]: Pins of type Power input and Unspecified are connected
+    ; warning
+    @(5250.00 mils, 1475.00 mils): Symbol #PWR014 Pin 1 [Power input, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[lib_symbol_issues]: Symbol 'LM2596SX-12' has been modified in library 'LM2596SX-12'
+    ; warning
+    @(5950.00 mils, 1175.00 mils): Symbol U1 [LM2596SX-12]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5250.00 mils, 1075.00 mils): Symbol U1 Pin 1 [VIN, Input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(5250.00 mils, 1475.00 mils): Symbol #PWR014 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1375.00 mils): Symbol C1N1 Pin 2 [Passive, Line]
+    @(9050.00 mils, 1375.00 mils): Symbol C10 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1375.00 mils): Symbol C1N1 Pin 2 [Passive, Line]
+    @(6775.00 mils, 4425.00 mils): Symbol D3 Pin 2 [2, Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1375.00 mils): Symbol C1N1 Pin 2 [Passive, Line]
+    @(2925.00 mils, 5525.00 mils): Symbol R2 Pin 2 [Unspecified, Line]
+[pin_to_pin]: Pins of type Passive and Unspecified are connected
+    ; warning
+    @(4250.00 mils, 1375.00 mils): Symbol C1N1 Pin 2 [Passive, Line]
+    @(3675.00 mils, 5375.00 mils): Symbol R3 Pin 2 [Unspecified, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(4250.00 mils, 1375.00 mils): Symbol C1N1 Pin 2 [Passive, Line]
+
+ ** ERC messages: 306  Errors 0  Warnings 306
